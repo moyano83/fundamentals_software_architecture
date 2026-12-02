@@ -4,6 +4,8 @@
 
 1. [Chapter 1: Introduction](#Chapter1)
 2. [Chapter 2: Architectural Thinking](#Chapter2)
+3. [Chapter 3: Modularity](#Chapter3)
+
 
 ## Chapter 1: Introduction<a name="Chapter1"></a>
 
@@ -36,4 +38,42 @@ Effective software architects understand not only technology but also the busine
 
 ## Chapter 2: Architectural Thinking<a name="Chapter2"></a>
 
+## Architecture Versus Design
 
+An architect is responsible for things like analyzing business requirements to extract and define the architectural characteristics (“-ilities”), 
+selecting which architecture patterns and styles would fit the problem domain, and creating components (the building blocks of the system). The 
+artifacts created from these activities are then handed off to the development team, which is responsible for creating class diagrams for each 
+component, creating user interface screens, and developing and testing source code.In this model the architect is disconnected from the 
+development teams, and as such the architecture rarely provides what it was originally set out to do. A tight collaboration between the architect 
+and the development team is essential for the success of any software project. 
+
+## Technical Breadth
+
+The kind of information a technologist should value differs with career stages.A large part of the value of an architect is a broad understanding 
+of technology and how to use it to solve particular problems. Architects must make decisions that match capabilities to technical constraints, a 
+broad understanding of a wide variety of solutions is valuable.
+
+## Analyzing Trade-Offs
+
+Thinking like an architect is all about seeing trade-offs in every solution, technical or otherwise, and analyzing those trade-offs to determine 
+what is the best solution.
+
+## Understanding Business Drivers
+Thinking like an architect is understanding the business drivers that are required for the success of the system and translating those 
+requirements into architecture characeristics. This is a challenging task that requires the architect to have some level of business domain 
+knowledge and healthy, collaborative relationships with key business stakeholders. 
+
+## Balancing Architecture and Hands-On Coding
+
+Every architect should code and be able to maintain a certain level of technical depth, without falling for the bottleneck trap. The bottleneck 
+trap occurs when the architect has taken ownership of code within the critical path of a project and becomes a bottleneck to the team.
+There are several ways to still be hands on and not lose tehcnical depth:
+
+    * Do frequent proof-of-concepts or POCs, whenever possible, the architect should write the best production-quality code they can
+    * Tackle some of the technical debt stories stories, freeing the development team up to work on the critical functional user stories
+    * Working on bug fixes within an iteration is another way of maintaining hands-on coding while helping the development team as well
+    * Leveraging automation by creating simple command-line tools and analyzers to help the development team
+    * Do frequent code reviews, doing code reviews has the added benefits of being able to ensure compliance with the architecture and to seek
+      out mentoring and coaching opportunities on the team.
+
+## Chapter 3: Modularity<a name="Chapter3"></a>
